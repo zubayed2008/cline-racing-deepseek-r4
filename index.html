@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Racing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        <div id="hud">
+            <div>Score: <span id="score">0</span></div>
+            <div>Speed: <span id="speedDisplay">1</span></div>
+        </div>
+        <div id="gameOver">
+            <h2>Game Over!</h2>
+            <p>Score: <span id="finalScore">0</span></p>
+            <button onclick="restartGame()">Play Again</button>
+        </div>
+        <div id="instructions">
+            A / ← : Left &nbsp;|&nbsp; D / → : Right &nbsp;|&nbsp; W / ↑ : Faster &nbsp;|&nbsp; S / ↓ : Slower
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
